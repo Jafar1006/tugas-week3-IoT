@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "author": "Smart Home IoT",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 47.4, "left": -4.6, "attrs": {} },
+    { "type": "wokwi-pir-motion-sensor", "id": "pir1", "top": -130.4, "left": -122.58, "attrs": {} },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldr1", "top": -112, "left": 86.4, "attrs": {} },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": 98.4, "left": 165.6, "attrs": { "volume": "0.5" } }
+  ],
+  "connections": [
+    [ "pir1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "pir1:OUT", "esp:D27", "green", [ "v0" ] ],
+    [ "pir1:GND", "esp:GND.2", "black", [ "v0" ] ],
+    [ "ldr1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "ldr1:AO", "esp:D34", "blue", [ "v0" ] ],
+    [ "ldr1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "bz1:2", "esp:D26", "orange", [ "v0" ] ],
+    [ "bz1:1", "esp:GND.1", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
